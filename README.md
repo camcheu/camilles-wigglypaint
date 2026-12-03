@@ -13,6 +13,10 @@ I was looking for an alternative to WigglyPaint as I really wanted more than 3 c
 - Multi-step undo and redo (up to 30 steps)
 - Load: open a GIF you exported earlier and keep drawing on it
 
+## To add:
+- Saved colour palettes
+- Syncing palettes with GIFs for re-editing
+
 ## Tips
 - To save your work, use Export, then Load the GIF later to continue working
 - Instagram doesn't take GIFs, so convert it to a MP4 or screen record the GIF
